@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Practica 15</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .contenedor {
+            width: 100%;
+        }
+
+        .fila {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .izquierda, .derecha {
+            width: 45%;
+        }
+    </style>
+</head>
+<body>
+
+<h2>ESTE ES UN MARCO CENTRADO</h2>
+
+<iframe 
+    src="https://es.wikipedia.org/wiki/HTML" 
+    width="600" 
+    height="250">
+</iframe>
+
+<div class="fila">
+    <div class="izquierda">
+        <p>ESTE ESTÁ A LA IZQUIERDA</p>
+        <iframe 
+            src="https://es.wikipedia.org" 
+            width="400" 
+            height="250">
+        </iframe>
+    </div>
+
+    <div class="derecha">
+        <p>Y ESTE A LA DERECHA</p>
+        <iframe 
+            src="https://es.wikipedia.org/wiki/HTML" 
+            width="400" 
+            height="250">
+        </iframe>
+    </div>
+</div>
+
+</body>
+</html>
